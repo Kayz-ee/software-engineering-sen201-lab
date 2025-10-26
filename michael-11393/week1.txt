@@ -1,0 +1,3 @@
+What is Software Engineering?
+
+Software engineering is the systematic application of engineering principles to the design, development, testing, and maintenance of software systems. It focuses on creating reliable, efficient, and scalable software that meets user needs. The process involves teamwork, documentation, version control, and quality assurance to ensure that the final product performs effectively and is easy to maintain.
